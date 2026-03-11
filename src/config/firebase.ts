@@ -6,13 +6,12 @@ import { getAnalytics } from 'firebase/analytics';
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyCaCFvFyqfox3LOzTilSRFJ2pXZr75H7Po",
-  authDomain: "tripmosaic-2925b.firebaseapp.com",
-  projectId: "tripmosaic-2925b",
-  storageBucket: "tripmosaic-2925b.firebasestorage.app",
-  messagingSenderId: "912611086795",
-  appId: "1:912611086795:web:9d62cba8789554e4e8a64e",
-  measurementId: "G-SYP4MBXKQC"
+  apiKey: "AIzaSyBaBVabXHlU7BkmHFGQO_bprm2Lvjg52VY",
+  authDomain: "travelmosaic-2c45d.firebaseapp.com",
+  projectId: "travelmosaic-2c45d",
+  storageBucket: "travelmosaic-2c45d.firebasestorage.app",
+  messagingSenderId: "254402073208",
+  appId: "1:254402073208:web:13a31aa0e2bd8c4888138d"
 };
 
 // Initialize Firebase
